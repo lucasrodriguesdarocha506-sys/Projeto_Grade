@@ -1,1 +1,1 @@
-Esse arquivo é um teste
+Aqui ficarao os requisitos da aplicacao
