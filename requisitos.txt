@@ -1,0 +1,104 @@
+Requisitos do sistema de gerenciamento estudantil
+
+
+Os requisitos serão divididos por setores de funcionalidade do software, sendo eles: gerenciamento das notas, gerenciamento das matérias e gerenciamento de arquivos.
+
+
+•	Gerenciamento de notas:
+
+
+O sistema deve poder exibir todas as notas referentes a cada atividade de cada matéria, sendo elas ED, Provas e PF
+
+O sistema deve poder exibir as medias referentes a matéria
+
+O sistema deve poder exibir as medias referentes as matérias, calculando o CR
+
+O sistema deve poder, para cada matéria, receber uma meta de quanto o aluno quer tirar na matéria e assim calcular quanto falta para tirar em cada atividade.
+
+O sistema deve poder receber uma meta de CR que o aluno deseja alcançar e, assim, dizer quanto ele precisa tirar em cada matéria.
+
+O sistema deve poder dizer quais matérias deverão receber uma atenção maior com base na nota e se a matéria é considerada difícil
+
+O sistema deve poder dizer quais matérias são consideradas difíceis previamente
+
+O sistema deve poder fazer um gráfico dizendo a disciplina, a nota e a respectiva meta que o aluno queria alcançar
+
+O sistema deve, para cada matéria, armazenar anotações que digam onde e o que o aluno deve estudar para melhorar.
+
+O sistema deve poder, para cada atividade, receber o conteúdo de cada questão, quanto a questão valia e quanto o aluno tirou
+
+Com base nas informações de cada atividade, o sistema deve poder dar sugestões de quais assuntos o aluno deveria reforçar
+
+O sistema deve poder, para cada matéria, receber e exibir quando será a data de cada atividade
+
+O sistema deve poder receber listas de exercícios, contendo número do exercício, assunto, se o aluno acertou, errou ou meio acertou e uma anotação do aluno de onde ele errou
+
+Com base nas listas de exercícios, o sistema deve poder informar onde o aluno mais costuma errar e quais as observações pessoais do aluno. Essa funcionalidade deve valer para outras atividades também. 
+
+O sistema deve poder produzir um infográfico que sintetize as seguintes informações: quais são as matérias, quanto o aluno tirou em cada atividade, qual o tipo de média, qual a sua meta, qual a sua média quanto falta para chegar na meta, qual sua meta de CR, quanto ele precisa tirar em cada matéria para isso e quais matérias o aluno deveria ficar atento. O gráfico não deve ser poluído demais, sendo grande se necessário. Demais informações podem ser vistos individualmente em cada matéria. 
+
+O sistema deve informar esse infográfico na tela inicial de cada período e deve ter opções de olhar individualmente para cada matéria. 
+
+Ao olhar para uma matéria, o sistema deve criar um infográfico sobre aquela matéria, dizendo a nota em cada atividade, sua meta, quanto precisa tirar para atingir a meta, observações do aluno, fraquezas além das próprias atividades como arquivos. 
+
+O sistema deve poder, com base na quantidade de questões, nos acertos, erros e meios acertos, dizer quantos % da atividade ou exercício, o aluno acertou e, supondo que a lista de exercícios fosse uma avaliação, qual seria a nota do aluno. 
+
+O sistema deve poder informar a área de cada matéria. 
+
+O sistema deve poder receber e exibir as informações de quais dias da semana e quais horários a aula ocorre. A verificar se deve aparecer no gráfico geral 
+
+O sistema deve, com base nas informações de cada matéria, sugerir dias para estudar qual matéria e qual assunto. A verificar se deve aparecer no gráfico geral
+
+A organização das abas deve ser a seguinte: 
+Principal: contém as informações gerais e as abas para cada matéria, além de funcionalidades básicas de navegação, como poder voltar para olhar outros períodos
+Matérias: deve conter as informações gerais da matéria e uma pasta de atividades. 
+Atividades: deve conter as abas das atividades referentes como Provas, EDs e PF
+Atividade(Provas, EDs ou PF): deve conter o arquivo da atividade, juntamente com a formatação especial que informe os dados das questões, já citado acima. Essa formatação especial ainda deve ser avaliada se tem que ser registrável no próprio software ou se o usuário deve entrar com um arquivo padronizado para leitura. 
+
+Além disso o sistema deve receber e exibir, se houver, pontos extras e inseri-los nos cálculos. 
+
+Por fim, para isso, o sistema deve receber, para cada matéria: tipo de média, os arquivos das avaliações e exercícios bem como as anotações individuais de cada questão, as notas referentes a cada atividade, os pesos de cada atividade, a meta esperada para a matéria e para o CR, se há e a quantia de pontos extras, as datas das atividades, os dias de aula e horários. ( pode por padrão sempre ter e ser 0).
+ # a ser revisado para ver se não está faltando nada
+
+•	Gerenciamento de matérias 
+
+
+O sistema deve poder exibir a grade horária bem como os caminhos que cada matéria faz. 
+
+A grade deve ser organizada com base no período e na área de cada matéria. 
+
+Cada elemento da grade deve conter nome e id, sendo o nome maior e o id menor. O id é correspondente ao código da disciplina. Por exemplo, o id de IPD é ICP-136
+
+O sistema deve poder registrar quais matérias já foram concluídas e quais matérias foram liberadas. Isso deve ser feito de forma visual e sem graves problemas de acessibilidade ( uma pessoa daltônica deve poder usar o software sem muitos problemas). 
+
+O sistema deve poder, ao selecionar uma matéria, dizer quais matérias ela tranca ao todo, diferenciando os trancamentos diretos dos indiretos. 
+
+O sistema deve poder exibir quais matérias são referentes a cada área, incluindo as eletivas. 
+
+O sistema deve poder receber qual foco o aluno quer, digamos computação científica, e assim recomendar matérias relacionadas. 
+
+O sistema deve poder dizer informações gerais da disciplina selecionar uma matéria. Essas informações são se a disciplina é considerada difícil, quais professores dão essa matéria, além dos materiais referentes a essa matéria (que podem ser encontrados no drive que os veteranos disponibilizaram).
+
+O sistema deve poder fazer análise de desempenho do aluno com base nas matérias que ele puxou em cada semestre. Para isso deve haver duas divisões: uma que diga em qual período que o aluno está e outra que diga quais matérias foram puxadas, além de um resumo do desempenho naquele período. 
+
+Com base no período estimado, o sistema deve poder dizer se, ao trancar uma matéria, reprovar ou simplesmente não puxá-la, se essa ação vai atrasar o curso e o quanto, em unidade de semestres. 
+
+Caso o aluno vá ficar ou já esteja atrasado, o sistema deve poder informar qual a melhor escolha de matérias, levando em consideração é claro o foco, para que o aluno não se atrase mais ou pelo menos recupere um pouco do atraso sem se atrasar mais. Essa escolha deve levar em consideração o número de matérias puxadas e sua dificuldade. Por exemplo, o sistema não deve recomendar que o aluno puxe muitas matérias difíceis além do escopo padrão. 
+
+Ao selecionar uma matéria, também deve ser exibido as informações do aluno sobre aquela matéria, se houver. 
+
+Como apêndice, o sistema, com base no foco que o aluno escolheu, deve poder indicar projetos, ICs e professores referentes, bem como seus e-mails, para que o aluno se integre mais. Além disso, seria interessante que o sistema indique materiais para o estudo autodidata, como livros, artigos e vídeos no YouTube. 
+
+Se houver uma API pública, o sistema deve poder fazer a busca desse livros e artigos na base minerva e indicar a biblioteca mais próxima que tenha. Além disso, o sistema deve buscar as outras informações dos professores no corpo docente. Caso não seja possível, um link já basta. A busca deve levar em consideração a universidade. Se não houver dados públicos disponíveis o sistema deve avisar prontamente que essa função não estava disponível. 
+
+
+
+•	Gerenciamento de arquivos:
+
+Por fim, para o gerenciador de arquivos, basta que seja possível administrar os arquivos como sistema normal de gerenciador de arquivos, incluindo todo o CRUD. Isso serve mais para unificar o local das informações e evitar que o aluno tenha que procurar nas pastas seus arquivos. Para isso, o sistema deve ter uma pasta própria em que o banco é armazenado e as demais informações e, dentro dessa pasta, uma pasta Data que possa ser modificada pelo software. 
+
+
+
+
+
+
